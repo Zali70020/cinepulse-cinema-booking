@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="50%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <circle cx="200" cy="165" r="70" fill="#fb923c" opacity="0.85"/>
+  <path d="M0 300 Q120 245 240 295 T400 280 L400 360 L0 360 Z" fill="#292524"/>
+  <text x="200" y="415" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="3">CRIMSON</text>
+  <text x="200" y="452" text-anchor="middle" fill="#fdba74" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="6">DUNE</text>
+  <text x="200" y="505" text-anchor="middle" fill="#fed7aa" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3">IMAX EPIC ADVENTURE</text>
+</svg>

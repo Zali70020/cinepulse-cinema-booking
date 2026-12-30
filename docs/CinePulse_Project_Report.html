@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CinePulse — Project Report</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 18mm 20mm 18mm;
+      @bottom-center {
+        content: "CinePulse | Project Report | Page " counter(page);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 9pt;
+        color: #6b7280;
+      }
+    }
+
+    @page :first {
+      @bottom-center {
+        content: "";
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      font-size: 10.2pt;
+      line-height: 1.48;
+      background: #ffffff;
+    }
+
+    /* Cover / Top Page */
+    .cover-page {
+      min-height: 252mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      padding: 28mm 14mm 18mm;
+      page-break-after: always;
+      border: 1.5px solid #d1dfd6;
+      border-radius: 6px;
+    }
+
+    .cover-badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: #e8f1eb;
+      color: #1f5f3b;
+      font-weight: 700;
+      font-size: 10pt;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      border: 1px solid #c3dacb;
+    }
+
+    .cover-center {
+      width: 100%;
+      max-width: 470px;
+    }
+
+    .cover-title {
+      font-size: 32pt;
+      font-weight: 800;
+      color: #1f5f3b;
+      margin: 0 0 10px;
+      letter-spacing: -0.4px;
+    }
+
+    .cover-subtitle {
+      font-size: 14pt;
+      color: #374151;
+      font-weight: 600;
+      margin: 0 0 22px;
+    }
+
+    .cover-rule {
+      width: 90px;
+      height: 4px;
+      background: #1f5f3b;
+      margin: 0 auto 28px;
+      border-radius: 2px;
+    }
+
+    .cover-meta-card {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      margin: 0 auto;
+      border: 1px solid #b8cbbd;
+    }
+
+    .cover-meta-card th,
+    .cover-meta-card td {
+      padding: 11px 14px;
+      border: 1px solid #c8d6cd;
+      font-size: 10.8pt;
+    }
+
+    .cover-meta-card th {
+      width: 36%;
+      background: #e8f1eb;
+      color: #1f5f3b;
+      font-weight: 700;
+    }
+
+    .cover-meta-card td {
+      color: #111827;
+      font-weight: 600;
+    }
+
+    .cover-footer {
+      font-size: 9.5pt;
+      color: #4b5563;
+      border-top: 1px solid #d1dfd6;
+      padding-top: 12px;
+      width: 100%;
+    }
+
+    /* Report Body Pages */
+    .report-body {
+      padding-top: 2px;
+    }
+
+    h2.section-heading {
+      color: #1f5f3b;
+      font-size: 13pt;
+      font-weight: 700;
+      margin: 14px 0 6px;
+      page-break-after: avoid;
+    }
+
+    h2.section-heading.first {
+      margin-top: 0;
+    }
+
+    table.overview-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0 14px;
+      font-size: 9.6pt;
+    }
+
+    table.overview-table th,
+    table.overview-table td {
+      border: 1px solid #b9c9be;
+      padding: 6px 9px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    table.overview-table thead th {
+      background: #e6f0e9;
+      color: #1f5f3b;
+      font-weight: 700;
+    }
+
+    table.overview-table td:first-child {
+      width: 24%;
+      font-weight: 600;
+      color: #1f2937;
+    }
+
+    p {
+      margin: 0 0 8px;
+      text-align: left;
+    }
+
+    ul, ol {
+      margin: 4px 0 10px 18px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .page-break-before {
+      page-break-before: always;
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 9pt;
+      background: #f3f4f6;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP / COVER PAGE -->
+  <section class="cover-page">
+    <div class="cover-badge">Web Technology — Semester Project Report</div>
+
+    <div class="cover-center">
+      <h1 class="cover-title">CinePulse</h1>
+      <p class="cover-subtitle">Cinema Ticket Booking Web Application</p>
+      <div class="cover-rule"></div>
+
+      <table class="cover-meta-card">
+        <tr>
+          <th>Project Name</th>
+          <td>CinePulse — Cinema Ticket Booking System</td>
+        </tr>
+        <tr>
+          <th>Submitted By</th>
+          <td>Faizan Haider<br />Zain Ali</td>
+        </tr>
+        <tr>
+          <th>Roll No</th>
+          <td>FA24-BCS-(378)<br />FA24-BCS-421</td>
+        </tr>
+        <tr>
+          <th>Course</th>
+          <td>Web Technology</td>
+        </tr>
+        <tr>
+          <th>Tech Stack</th>
+          <td>HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB (Mongoose)</td>
+        </tr>
+        <tr>
+          <th>Submission Date</th>
+          <td>December 30, 2026</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="cover-footer">
+      Department of Computer Science • Web Technology Semester Project
+    </div>
+  </section>
+
+  <!-- BODY PAGES -->
+  <main class="report-body">
+    <h2 class="section-heading first">Project Overview</h2>
+    <table class="overview-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Project name</td>
+          <td>CinePulse</td>
+        </tr>
+        <tr>
+          <td>Project type</td>
+          <td>Full-stack cinema ticket booking and theater management web application</td>
+        </tr>
+        <tr>
+          <td>Frontend</td>
+          <td>React 18 + Vite + Custom CSS3 + Lucide React Icons</td>
+        </tr>
+        <tr>
+          <td>Backend</td>
+          <td>Node.js + Express.js REST API</td>
+        </tr>
+        <tr>
+          <td>Database</td>
+          <td>MongoDB (Mongoose ODM) with Local JSON Store fallback</td>
+        </tr>
+        <tr>
+          <td>Core Features</td>
+          <td>Movie browsing, interactive seat map, ticket CRUD, double-booking guard &amp; admin panel</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-heading">1. Executive Summary</h2>
+    <p>
+      CinePulse is a full-stack cinema ticket booking web application that allows moviegoers to browse currently screening films, inspect showtimes, select seats on an interactive hall map, and receive instant E-Ticket confirmation codes. It also provides booking management and an administrative dashboard for movie catalog maintenance.
+    </p>
+    <p>
+      The system combines a responsive React web interface, a Node.js and Express.js REST API server, and Mongoose database schemas supporting both MongoDB and a built-in local JSON persistence fallback for zero-setup execution.
+    </p>
+
+    <h2 class="section-heading">2. Problem Statement</h2>
+    <p>
+      Traditional cinema counters and manual ticket registers make it difficult to track seat availability across multiple showtimes, avoid double bookings, and update or cancel customer reservations efficiently. Customers lack instant visibility into available seats, while staff struggle to manage movie schedules and calculate sales totals accurately. CinePulse provides one centralized web platform to automate seat selection, ticket generation, and full CRUD management.
+    </p>
+
+    <h2 class="section-heading">3. Project Aim and Objectives</h2>
+    <p><strong>Main aim:</strong> design and implement a modern, full-stack cinema ticket booking system demonstrating end-to-end CRUD operations across frontend, backend, and database layers.</p>
+    <ul>
+      <li>Display active movies with genre filtering, live search, ratings, halls, and showtimes.</li>
+      <li>Provide an interactive 48-seat theater map (rows <code>A–F</code>, seats <code>1–8</code>) showing available, selected, and booked seats per showtime.</li>
+      <li>Prevent double-booking by validating seat availability on the server before confirming or updating reservations.</li>
+      <li>Generate unique E-Ticket booking codes (e.g., <code>CP-AB1024</code>) and calculate total ticket prices server-side.</li>
+      <li>Support updating customer reservation details/status and deleting bookings to immediately release seats.</li>
+      <li>Provide an Admin Panel to create, edit, and delete movies while displaying live revenue and seat-sales statistics.</li>
+    </ul>
+
+    <h2 class="section-heading">4. Proposed System and Main Modules</h2>
+    <ul>
+      <li><strong>Now Showing &amp; Movie Discovery:</strong> hero featured banner, genre filter pills (<code>All</code>, <code>Action</code>, <code>Sci-Fi</code>, <code>Drama</code>, <code>Thriller</code>, <code>Comedy</code>), search bar, and movie cards with custom SVG posters.</li>
+      <li><strong>Interactive Seat Booking Modal:</strong> showtime switcher, real-time occupied seat fetching, seat toggle selection, customer form validation, and E-Ticket confirmation view.</li>
+      <li><strong>My Bookings Management (Read, Update, Delete):</strong> search reservations by booking code, customer name, email, or movie title; edit customer info or toggle <code>confirmed</code>/<code>cancelled</code> status; delete bookings to free seats.</li>
+      <li><strong>Admin Panel &amp; Analytics:</strong> KPI summary cards (Total Movies, Confirmed Bookings, Seats Sold, Total Revenue) alongside a movie creation/editing form and management table.</li>
+      <li><strong>Backend REST API &amp; Persistence Layer:</strong> Express routes, Mongoose models (<code>Movie</code> and <code>Booking</code>), seat conflict validation, and automatic fallback persistence in <code>server/data/store.json</code> when <code>MONGO_URI</code> is unset.</li>
+    </ul>
+
+    <h2 class="section-heading page-break-before">5. Technology Stack</h2>
+    <ul>
+      <li><strong>Frontend:</strong> HTML5, CSS3 (custom dark cinema theme), JavaScript (ES Modules), React 18, Vite 6, and Lucide React icons.</li>
+      <li><strong>Backend:</strong> Node.js, Express.js, CORS, and dotenv.</li>
+      <li><strong>Database:</strong> MongoDB via Mongoose ODM (<code>Movie</code> and <code>Booking</code> schemas) with built-in local JSON file fallback.</li>
+      <li><strong>Tools:</strong> Windows 11, VS Code / Antigravity IDE, PowerShell, Node.js/npm, and modern web browsers.</li>
+    </ul>
+
+    <h2 class="section-heading">6. System Workflow</h2>
+    <ol>
+      <li>The user opens the CinePulse web application, which fetches health status, movies, and bookings from the Express backend.</li>
+      <li>The Now Showing page displays featured and active movies with genre filtering and search controls.</li>
+      <li>The user clicks a showtime or "Book Seats" to open the interactive seat map, which queries occupied seats for that movie and showtime.</li>
+      <li>The user selects available seats, enters name, email, and phone number, and submits the booking request.</li>
+      <li>The Express API verifies seat availability, computes total price from the movie record, saves the booking, and returns a unique E-Ticket code.</li>
+      <li>In the My Bookings tab, the user can search reservations, edit customer details or booking status, or delete a booking to release seats.</li>
+      <li>In the Admin Panel, administrators view live cinema statistics and add, update, or remove movies via REST API calls.</li>
+    </ol>
+
+    <h2 class="section-heading">7. Completed Work</h2>
+    <ul>
+      <li>React + Vite frontend built with modular components for movies, seat map modal, bookings CRUD, and admin dashboard.</li>
+      <li>Express.js REST API implemented with full CRUD routes for <code>/api/movies</code> and <code>/api/bookings</code> plus <code>/api/health</code> and <code>/api/bookings/occupied</code>.</li>
+      <li>Mongoose schemas defined for <code>Movie</code> and <code>Booking</code> (with <code>ObjectId</code> reference to <code>Movie</code>).</li>
+      <li>Dual-mode persistence implemented in <code>dataService.js</code> supporting MongoDB via <code>MONGO_URI</code> and automatic local JSON storage fallback.</li>
+      <li>Server-side double-booking prevention (<code>409 Conflict</code>) and automatic seat release on cancellation/deletion implemented.</li>
+      <li>Offline-ready custom SVG movie posters created and frontend production build (<code>vite build</code>) verified with zero errors.</li>
+      <li>All backend CRUD endpoints verified against a live Express server instance.</li>
+    </ul>
+
+    <h2 class="section-heading">8. Limitations and Future Scope</h2>
+    <p>
+      The current version focuses on core booking and CRUD workflows and does not include user login/JWT authentication, role-based access guards, or online payment gateway integration. By default, when <code>MONGO_URI</code> is not configured in <code>server/.env</code>, data is stored locally in <code>store.json</code> rather than a cloud database. Future enhancements can add user accounts, payment processing, and downloadable QR-coded tickets.
+    </p>
+
+    <h2 class="section-heading">9. Conclusion</h2>
+    <p>
+      CinePulse successfully unifies movie browsing, interactive seat reservation, booking management, and administrative catalog control into one full-stack web application, demonstrating practical React frontend state management, Express REST APIs, and Mongoose/JSON CRUD persistence.
+    </p>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="60%" stop-color="#134e4a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <rect x="115" y="105" width="170" height="170" rx="16" fill="none" stroke="#2dd4bf" stroke-width="3" opacity="0.8"/>
+  <rect x="145" y="135" width="110" height="110" rx="10" fill="none" stroke="#5eead4" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="200" cy="190" r="24" fill="#2dd4bf" opacity="0.85"/>
+  <text x="200" y="410" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="2">THE MIDNIGHT</text>
+  <text x="200" y="446" text-anchor="middle" fill="#2dd4bf" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="5">CIPHER</text>
+  <text x="200" y="505" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3">MYSTERY THRILLER</text>
+</svg>

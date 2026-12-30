@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="75" fill="none" stroke="#f59e0b" stroke-width="4"/>
+  <polygon points="182,175 182,245 240,210" fill="#f59e0b"/>
+  <text x="200" y="385" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">CINEPULSE</text>
+  <text x="200" y="420" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="3">NOW SHOWING</text>
+</svg>
